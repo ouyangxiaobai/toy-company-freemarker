@@ -1,0 +1,763 @@
+/*é¢‘é“é¦–é¡µ*/
+#hotarea {
+    border-top: 1px solid #eee;
+}
+
+#hotarea li {
+    float: left;
+    width: 50%;
+    margin: -1px -1px 0 0;
+    padding: 0;
+    line-height: 32px;
+    border-bottom: 1px solid #eee;
+    border-right: 1px solid #eee;
+    text-align: center;
+}
+
+#hotarea li.nor {
+    border-right: 0;
+}
+
+.im0m {
+    width: 660px;
+    float: left;
+    margin: 20px;
+    height: 512px;
+}
+
+.im0a {
+    width: 640px;
+    padding-left: 20px;
+    height: 212px;
+    margin-top: 20px;
+    background: #FFFFFF;
+}
+
+.im0a div {
+    width: 108px;
+    height: 212px;
+    margin-right: 20px;
+    float: left;
+    overflow: hidden;
+}
+
+.im0a img {
+    width: 108px;
+    height: 212px;
+    -webkit-transition: all .2s ease-in-out;
+    -moz-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+.im0a img:hover {
+    -webkit-transform: scale(1.05);
+    -moz-transform: scale(1.05);
+    -ms-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05);
+}
+
+.im0r {
+    width: 300px;
+    float: left;
+    height: 532px;
+    margin-top: 20px;
+}
+
+.im0u {
+    height: 300px;
+    overflow: hidden;
+    background: #FFFFFF;
+}
+
+.im0t {
+    height: 212px;
+    overflow: hidden;
+    margin-top: 20px;
+    background: #FFFFFF;
+}
+
+.im0t-list {
+    height: 150px;
+    overflow: hidden;
+    margin: 15px 16px;
+}
+
+.im0t-list li {
+    height: 25px;
+    line-height: 25px;
+    overflow: hidden;
+}
+
+.im0t-list li .f_r {
+    padding-left: 16px;
+    color: #666666;
+}
+
+.im0g {
+    height: 75px;
+    overflow: hidden;
+    padding: 0 10px;
+}
+
+.im0g div {
+    width: 70px;
+    height: 75px;
+    float: left;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.im0g div:hover {
+    background: #EEEEEE;
+}
+
+.im0g img {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 6px;
+}
+
+.im0g em {
+    font-style: normal;
+    background: #FF6600;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-size: 12px;
+    z-index: 3;
+    position: absolute;
+    display: block;
+    width: 16px;
+    height: 16px;
+    line-height: 16px;
+    overflow: hidden;
+    text-align: center;
+    margin: 0 0 0 42px;
+}
+
+.ian-h {
+}
+
+.ian-h ul {
+    border-bottom: #DDDDDD 1px solid;
+    height: 29px;
+    padding-left: 16px;
+}
+
+.ian-h li {
+    border: #FFFFFF 1px solid;
+    border-bottom: #DDDDDD 1px solid;
+    display: inline-block;
+    height: 28px;
+    line-height: 28px;
+    margin-right: 16px;
+    padding: 0 10px;
+    float: left;
+}
+
+.ian-h .on {
+    border: #DDDDDD 1px solid;
+    border-bottom: #FFFFFF 1px solid;
+}
+
+.ian-b {
+    height: 66px;
+    overflow: hidden;
+    margin: 10px 16px 6px 16px;
+}
+
+.ian-b li {
+    height: 22px;
+    line-height: 22px;
+    overflow: hidden;
+}
+
+.ian-b li .f_r {
+    padding-left: 16px;
+    color: #666666;
+}
+
+.ian-b div {
+    float: left;
+    width: 32px;
+    height: 32px;
+    line-height: 16px;
+    padding: 14px;
+    text-align: center;
+    border: #DDDDDD 2px solid;
+    border-radius: 50%;
+}
+
+.ian-b div:hover {
+    border: #FF6600 2px solid;
+}
+
+.ian-b p {
+    float: left;
+    width: 38px;
+    height: 16px;
+    padding: 24px 0;
+    margin: 6px 0 0 0;
+    text-align: center;
+    font-weight: bold;
+    color: #DDDDDD;
+    font-family: simsun;
+}
+
+.im-b {
+    overflow: hidden;
+    border: #DDDDDD 1px solid;
+    margin-bottom: 20px;
+}
+
+.im-l {
+    width: 197px;
+    height: 800px;
+    border-right: #DDDDDD 1px solid;
+    float: left;
+    background: #F2F2F2;
+}
+
+.im-l p {
+    margin: 20px 0 10px 20px;
+    font-size: 18px;
+}
+
+.im-l li {
+    width: 78px;
+    padding-left: 20px;
+    float: left;
+    height: 32px;
+    line-height: 32px;
+    font-size: 14px;
+    overflow: hidden;
+}
+
+.im-l div {
+    width: 170px;
+    height: 260px;
+    margin: 10px auto;
+    overflow: hidden;
+}
+
+.im-l div img {
+    -webkit-transition: all .2s ease-in-out;
+    -moz-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+.im-l div:hover img {
+    -webkit-transform: scale(1.05);
+    -moz-transform: scale(1.05);
+    -ms-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05);
+}
+
+.im-r {
+    width: 1000px;
+    float: left;
+}
+
+.im-b-sell {
+    height: 504px;
+    background: #F2F2F2;
+}
+
+.im-r-sell div {
+    width: 134px;
+    border: #FFFFFF 1px solid;
+    margin: 20px 0 0 20px;
+    padding: 20px;
+    height: 180px;
+    float: left;
+    background: #FFFFFF;
+}
+
+.im-r-sell div:hover {
+    border: #FF6600 1px solid;
+}
+
+.im-r-sell b {
+    display: block;
+    height: 40px;
+    line-height: 40px;
+    color: #FF6600;
+    font-size: 14px;
+}
+
+.im-r-sell p {
+    height: 40px;
+    line-height: 20px;
+    margin: 0;
+    overflow: hidden;
+    font-size: 12px;
+}
+
+/*å†…é¡µ*/
+.sell_tip {
+    width: 180px;
+    height: 70px;
+    background: url('image/sell_tip.gif') no-repeat;
+    overflow: hidden;
+    z-index: 1000;
+    position: absolute;
+}
+
+.sell_tip p {
+    margin: 0 0 4px 2px;
+    font-weight: bold;
+}
+
+.sell_tip div {
+    padding: 8px 0 0 10px;
+}
+
+.tool {
+    padding: 0;
+    border: #DDDDDD 1px solid;
+    margin: 20px 0 20px 0;
+}
+
+.tool table {
+    float: right;
+    width: 60%;
+    padding: 8px;
+}
+
+.tool select {
+    padding: 2px;
+}
+
+.tool-btn {
+    background: url('image/btn_1.gif') no-repeat;
+    height: 22px;
+    line-height: 22px;
+    width: 70px;
+    padding: 0 0 0 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.tool-btn:hover {
+    background: url('image/btn_2.gif') no-repeat;
+}
+
+.tool_type {
+    float: left;
+    width: 38%;
+}
+
+.tool_type a {
+    display: block;
+    float: left;
+    width: 80px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 14px;
+    text-align: center;
+    border-right: 1px solid #ddd;
+}
+
+.tool_type a.on {
+    background: #eee;
+}
+
+.img_list li {
+    height: 22px;
+    line-height: 22px;
+    overflow: hidden;
+}
+
+.product_option {
+    padding: 10px 20px 10px 20px;
+}
+
+.iq_btn {
+    margin-top: 10px;
+    border: none !important;
+}
+
+.cc_inp {
+    border: #CCCCCC 1px solid;
+    text-align: center;
+}
+
+.list-sell {
+    width: 960px;
+}
+
+.list-sell div {
+    float: left;
+    width: 218px;
+    margin: 0 20px 20px 0;
+    border: 1px solid #eee;
+}
+
+.list-sell div img {
+    -webkit-transition: all .2s ease-in-out;
+    -moz-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+.list-sell p {
+    margin: 0;
+    padding: 0 10px 0 10px;
+}
+
+.list-sell p span {
+    float: right;
+}
+
+.list-sell p.img {
+    width: 218px;
+    height: 175px;
+    text-align: center;
+    padding: 0;
+    overflow: hidden;
+}
+
+.list-sell p.price {
+    line-height: 30px;
+    height: 30px;
+    overflow: hidden;
+}
+
+.list-sell p.price em {
+    font-style: normal;
+    font-size: 16px;
+    color: #e60000;
+}
+
+.list-sell p.price em b {
+    font-size: 18px;
+}
+
+.list-sell p.price span {
+    color: #999;
+}
+
+.list-sell p.txt {
+    line-height: 22px;
+    height: 44px;
+    overflow: hidden;
+}
+
+.list-sell p.txt span.highlight {
+    float: none;
+}
+
+.list-sell p.com {
+    border-top: 1px solid #eee;
+    margin-top: 5px;
+    line-height: 30px;
+    height: 30px;
+    overflow: hidden;
+}
+
+.list-sell p.com span {
+    display: block;
+    height: 30px;
+    width: 16px;
+    margin-left: 5px;
+}
+
+.list-sell p.com span.val {
+}
+
+.list-sell div:hover {
+    border: 1px solid #e60000;
+}
+
+.list-sell div:hover img {
+    -webkit-transform: scale(1.05);
+    -moz-transform: scale(1.05);
+    -ms-transform: scale(1.05);
+    -o-transform: scale(1.05);
+    transform: scale(1.05);
+}
+
+.list-sell br.c_b {
+    clear: none;
+    display: none;
+}
+
+.kw-side li {
+    float: left;
+    width: 50%;
+    height: 30px;
+    line-height: 30px;
+    overflow: hidden;
+    text-indent: 6px;
+}
+
+.items {
+    float: right;
+    color: #999;
+}
+
+.items h1 {
+    display: inline;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+.box-hot {
+    border: 1px solid #ddd;
+    max-width: 1198px;
+    overflow: hidden;
+}
+
+.box-hot h3 {
+    line-height: 39px;
+    height: 39px;
+    border-bottom: 1px solid #ddd;
+    margin: 0;
+    padding: 0 10px 0 10px;
+    font-size: 16px;
+    background: #eee;
+}
+
+.box-hot h3 span {
+    float: right;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.side-elite {
+    text-align: center;
+}
+
+.side-elite h3 {
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+    padding: 15px 0 10px 0;
+}
+
+.side-elite li {
+    margin: 10px 0 15px 0
+}
+
+.side-elite li span {
+    display: block;
+    height: 20px;
+    line-height: 20px;
+    overflow: hidden;
+    padding: 0 10px 0 10px
+}
+
+.side-elite li img {
+    width: 120px;
+    height: 90px;
+}
+
+.sell-title {
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 28px;
+    height: 28px;
+    overflow: hidden;
+    margin: 0px 0 20px 0;
+    text-indent: 10px;
+    text-align: center;
+}
+
+.sell-price {
+    border-top: 1px solid #e60000;
+}
+
+.sell-price td {
+    line-height: 20px;
+    text-align: left;
+}
+
+.sell-info td {
+    line-height: 20px;
+}
+
+.sell-contact {
+    background: #f2f2f2;
+}
+
+.sell-contact .img {
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    border: 2px solid #ddd;
+}
+
+.sell-contact p {
+    font-size: 14px;
+    line-height: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.sell-btn {
+    margin-top: 30px;
+}
+
+.sell-btn a {
+    display: inline-block;
+    width: 135px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 3px;
+    border: 1px solid #e60000;
+    font-size: 16px;
+    text-align: center;
+    margin-right: 25px;
+    color: #e60000;
+    cursor: pointer;
+}
+
+.sell-btn a:hover {
+    background: #e60000;
+    color: #fff;
+}
+
+.sell-btn a.on {
+    background: #e60000;
+    color: #fff;
+}
+
+.sell-more {
+    margin: 20px;
+    font-size: 14px;
+}
+
+.sell-more a {
+    height: 30px;
+    line-height: 30px;
+    margin: 5px 10px 0 5px;
+    padding: 0 5px 0 5px;
+}
+
+.popbox {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.popbox .form {
+    width: 500px;
+    height: 400px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: -200px 0 0 -250px;
+    background: #FFFFFF;
+    border: 5px solid #666;
+    overflow: hidden;;
+}
+
+.popbox p {
+    margin: 0;
+    background: #e60000;
+    padding: 6px 4px 6px 6px;
+    font-size: 14px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.popbox p img {
+    float: right;
+    cursor: pointer;
+}
+
+.list-sell-side {
+    margin: 0 10px 0 10px;
+}
+
+.list-sell-side div {
+    margin: 10px 0 8px 0;
+}
+
+.list-sell-side p {
+    margin: 0;
+    padding: 0;
+}
+
+.list-sell-side p.img {
+    width: 200px;
+    height: 150px;
+    text-align: center;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.list-sell-side p.price {
+    line-height: 30px;
+    height: 30px;
+    overflow: hidden;
+}
+
+.list-sell-side p.price em {
+    font-style: normal;
+    font-size: 16px;
+    color: #e60000;
+}
+
+.list-sell-side p.price em b {
+    font-size: 18px;
+}
+
+.list-sell-side p.txt {
+    line-height: 22px;
+    height: 44px;
+    overflow: hidden;
+}
+
+.property {
+    padding: 20px;
+    margin: 0;
+    border: none;
+}
+
+.property li {
+    float: left;
+    width: 33%;
+    height: 26px;
+    line-height: 26px;
+    overflow: hidden;
+}
+
+#content {
+    padding: 20px 100px 20px 100px;
+}
+
+#content img {
+    margin: 0 auto;
+}
+
+.kw-more {
+    line-height: 25px;
+}
+
+.kw-more a {
+    margin: 0 10px 10px 10px;
+}
+
+.sell-new {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0 10px 0
+}
+
+.sell-new li {
+    float: left;
+    width: 25%;
+    height: 30px;
+    line-height: 30px;
+    overflow: hidden;
+    background: url('image/li_dot.gif') no-repeat 6px center;
+    text-indent: 15px;
+}

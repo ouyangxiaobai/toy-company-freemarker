@@ -1,0 +1,145 @@
+.inquiry-box img{
+    width: auto;
+}
+.inquiry-box .layui-layer-content{
+    padding:5px 15px
+}
+.inquiry-box .layui-input-block{
+    margin-left:0 !important;
+}
+.layui-col-md-offset1{
+    margin-left:10px !important;
+}
+.inquiry-box .layui-form-item{
+    clear: none !important;
+}
+.dialog-box{
+    height: 300px;
+    /*overflow-y:scroll;*/
+    border: 1px solid #e2e2e2;
+    border-style: none none solid none;
+    margin-bottom: 15px;
+}
+
+
+#dialog-list li{
+    padding:10px 0;
+}
+#dialog-list li img{
+    width:50px;
+    margin-top: 5px;
+    border-radius:50px
+}
+.pull-left{
+    float:left !important;
+}
+.pull-right{
+    float:right !important;
+    text-align:right;
+}
+.message-user{
+    line-height: 22px;
+}
+#dialog-list .message-time{
+    color:#c2c2c2;
+    font-size: 11px;
+    padding-left:15px
+}
+#dialog-list .message-item{
+    /*font-weight: bold;*/
+    background-color: #ececec;
+    border-radius: 15px;
+    padding:5px 15px;
+    word-wrap: break-word;
+    word-break: break-all;
+    /*border:1px solid #ccc*/
+}
+#dialog-list .message-item-right{
+    background-color: #cfead6;
+}
+
+.message-box-left{
+    margin:0 0 0 60px !important;
+}
+.message-box-right{
+    margin:0 60px 0 0 !important;
+}
+
+span.rand-code{
+    padding:0 10px;
+    display:inline-block;
+}
+
+.layui-layer-title img{
+    margin:5px 15px 0 0;
+    width:40px;
+    height:40px;
+    border-radius:40px
+}
+
+#in-captcha{
+    height: 37px;
+}
+
+.layui-layer-title{
+    background-color: #FF5722;
+    color:white;
+    height: 50px;
+    line-height: 50px;
+}
+.layui-layer-close{
+    background-image:none;
+    color:white !important;
+    font-size: 15px !important;
+}
+.layui-layer-btn{
+    padding: 0 !important;
+}
+.layui-layer-content{
+    padding:15px 0;
+}
+.layui-icon-close{
+    font-size: 12px;
+    color:#ffffff;
+}
+#in-content{
+    border-style: none none solid none;
+    border-bottom: 1px solid #ddd;
+}
+
+/*
+ å¤„ç†å†²çª
+*/
+td{
+    padding: 15px !important;
+}
+a:hover{
+    color:red
+}
+.nav-footer a:hover{
+    color:white;
+}
+
+table{
+    border-collapse:inherit !important;
+    border-spacing:1px !important;
+}
+body{
+    font-size: 12px;
+    margin:0 auto !important;
+}
+.askbar{
+    max-width: 640px !important;
+}
+h1, h2, h3, h4{
+    font-weight: bold;
+}
+
+@media screen and (max-width:767px) {
+    .dialog-box{
+        height: 150px;
+    }
+    .layui-col-md-offset1{
+        margin-left:0 !important;
+    }
+}
